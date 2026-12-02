@@ -1,1 +1,0 @@
-import{a as s}from"./chunk-SVHXS5K4.js";async function o(e,r){return(await s())?.window.showInformationMessage(e,...r??[])}async function t(e){return(await s())?.window.showErrorMessage(e)}export{o as a,t as b};
