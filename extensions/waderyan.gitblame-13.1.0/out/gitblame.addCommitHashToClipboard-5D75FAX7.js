@@ -1,0 +1,1 @@
+import{a as o,b as e}from"./chunk-PBHEXEAQ.js";import"./chunk-SVHXS5K4.js";async function s(t,a){let i=await t?.commit(!1);i?.commit.isCommitted()?(await a(i.commit.hash),await o("Copied hash")):await e("No commit to copy hash from")}export{s as addCommitHashToClipboard};
